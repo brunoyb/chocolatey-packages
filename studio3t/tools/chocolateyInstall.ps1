@@ -1,8 +1,8 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $packageName = 'studio3t'
-$url64 = 'https://download.studio3t.com/studio-3t/windows/2026.16.0/studio-3t-x64.zip'
-$checksum64 = 'ce0846b0977a009967e6e2f392194b0c3ddf4cbe7cc636e5cf25ebee23b82cf7'
+$url64 = 'https://download.studio3t.com/studio-3t/windows/2026.17.0/studio-3t-x64.zip'
+$checksum64 = 'eacb1fdb8c373670b7e36e60d17de3eb585d41018cf676fc24cd45042a3241b2'
 $checksumType64 = 'sha256'
 $toolsDir = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 
