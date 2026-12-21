@@ -3,8 +3,8 @@
 $packageName = 'sbt'
 $fileType = 'msi'
 $silentArgs = '/quiet'
-$url = 'https://github.com/sbt/sbt/releases/download/v2.1.3/sbt-2.1.3.msi'
-$checksum = '5cbb1a46eb54866b20e70310b054a6ab37a235dec2d6f56af0dfbf958f3fd4c1'
+$url = 'https://github.com/sbt/sbt/releases/download/v2.1.4/sbt-2.1.4.msi'
+$checksum = '43ed4bf687ab8efc31d885df893c8e57c1599691e45a2d4d76cd4b8cb6a5fb91'
 $checksumType = 'sha256'
 $toolsDir = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 
